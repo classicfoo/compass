@@ -179,7 +179,7 @@ public final class MainActivity extends Activity implements SensorEventListener 
             if (gotHeading) {
                 c.save(); c.translate(0,cy); c.rotate((float)-currentHeading);
                 Path north = new Path(); north.moveTo(0,-78); north.lineTo(9,0); north.lineTo(-9,0); north.close();
-                paint.setStyle(Paint.Style.FILL); paint.setColor(ink); c.drawPath(north,paint);
+                paint.setStyle(Paint.Style.FILL); paint.setColor(Color.rgb(198, 40, 40)); c.drawPath(north,paint);
                 Path south = new Path(); south.moveTo(0,78); south.lineTo(9,0); south.lineTo(-9,0); south.close();
                 paint.setColor(Color.rgb(194,194,191)); c.drawPath(south,paint);
                 c.restore();
